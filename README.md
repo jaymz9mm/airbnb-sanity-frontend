@@ -1,9 +1,9 @@
-# AirBnb Sanity.io Frontend
+# BeeBnb Sanity.io Frontend
 
 
-This repository is to support my tutorial on how to build an AirBnb Clone with structured content using Sanity.io and Next.js. View the full tutorial [here](https://youtu.be/mx1dbMzd3tU) 📺
+This repository is to support my tutorial on how to build a BeeBnb Clone with structured content using Sanity.io and Next.js. View the full tutorial [here](https://youtu.be/mx1dbMzd3tU) 📺
 
-In this video I show you how to build an AirBnB Clone, as well as manage all your data visually. We are going to build a backend for the app that defines the relationships between our data thanks to Schemas and Types, and add data using Sanity Studio ( https://www.sanity.io/ )
+In this video I show you how to build a BeeBnB Clone, as well as manage all your data visually. We are going to build a backend for the app that defines the relationships between our data thanks to Schemas and Types, and add data using Sanity Studio ( https://www.sanity.io/ )
 
 Topics we will be touching on:
 * Schemas
@@ -33,13 +33,13 @@ and much more!
 1:03:57 - Building our Next.js pages\
 1:24:23 - Styling with CSS and Google Fonts\
 1:31:10 - Adding in our images\
-1:43:25 - Adding in our AirBnB property information styling\
+1:43:25 - Adding in our BeeBnB property information styling\
 1:46:45 - Adding in Review information\
 1:54:25 - Adding in Location information\
 2:06:01 - Adding Links with Next.js\
-2:07:15 - Building our AirBnB’s home page\
+2:07:15 - Building our BeeBnB's home page\
 2:17:40 - Building our NavBar component\
-2:21:30 - Adding our AirBnB logo\
+2:21:30 - Adding our BeeBnB logo\
 2:23:35 - Adding a Cluster Map\
 2:30:25 - Conclusion
 
@@ -80,4 +80,3 @@ yarn dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-

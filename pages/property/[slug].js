@@ -54,7 +54,7 @@ const Property = ({
             <b>Enhanced Clean</b>
           </h4>
           <p>
-            This host is committed to Airbnb's 5-step enhanced cleaning process.
+            This host is committed to Bebnb's 5-step enhanced cleaning process.
           </p>
           <h4>
             <b>Amenities for everyday living</b>
