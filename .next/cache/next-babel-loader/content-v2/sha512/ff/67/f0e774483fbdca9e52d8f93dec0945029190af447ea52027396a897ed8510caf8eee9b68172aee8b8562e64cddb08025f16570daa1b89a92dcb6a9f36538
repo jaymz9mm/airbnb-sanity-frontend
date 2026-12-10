@@ -1,0 +1,1 @@
+{"ast":null,"code":"export var isMultiple = function isMultiple(value) {\n  return value === 0 || value > 1 ? \"s\" : \"\";\n};","map":null,"metadata":{},"sourceType":"module"}
