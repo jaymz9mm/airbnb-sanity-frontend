@@ -4,6 +4,10 @@ import Image from "../../components/Image"
 import Review from "../../components/Review"
 import Map from "../../components/Map"
 import Link from "next/link"
+import { useState } from "react"
+import { DateRange } from "react-date-range"
+import "react-date-range/dist/styles.css"
+import "react-date-range/dist/theme/default.css"
 
 const Property = ({
   title,
@@ -19,6 +23,22 @@ const Property = ({
   reviews,
 }) => {
   const reviewAmount = reviews.length
+  const [isDatepickerOpen, setIsDatepickerOpen] = useState(false)
+  const [dateRange, setDateRange] = useState([
+    {
+      startDate: new Date(),
+      endDate: new Date(),
+      key: "selection",
+    },
+  ])
+
+  const handleDatepickerToggle = () => {
+    setIsDatepickerOpen(!isDatepickerOpen)
+  }
+
+  const handleDateChange = (item) => {
+    setDateRange([item.selection])
+  }
 
   console.log(images)
   return (
@@ -76,9 +96,23 @@ const Property = ({
           <h4>
             {reviewAmount} review{isMultiple(reviewAmount)}
           </h4>
-          <Link href="/">
-            <div className="button">Change Dates</div>
-          </Link>
+          <div className="datepicker-container">
+            <button
+              className="datepicker-button"
+              onClick={handleDatepickerToggle}
+            >
+              Change Dates
+            </button>
+            {isDatepickerOpen && (
+              <div className="datepicker-wrapper">
+                <DateRange
+                  ranges={dateRange}
+                  onChange={handleDateChange}
+                  rangeColors={["#ff385c"]}
+                />
+              </div>
+            )}
+          </div>
         </div>
       </div>
 
