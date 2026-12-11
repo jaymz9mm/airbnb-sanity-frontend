@@ -77,7 +77,7 @@ const Property = ({
             {reviewAmount} review{isMultiple(reviewAmount)}
           </h4>
           <Link href="/">
-            <div className="button">Change Dates</div>
+            <div className="button">select a new trip</div>
           </Link>
         </div>
       </div>
