@@ -81,3 +81,14 @@ yarn dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Dependencies
+
+This project relies on the following key dependencies:
+
+- **Next.js 10.1.3** - React framework for production-grade applications with server-side rendering and static generation
+- **React 17.0.2 & react-dom 17.0.2** - JavaScript library for building user interfaces with reusable components
+- **@react-google-maps/api 2.1.1** - React wrapper for the Google Maps JavaScript API, used for displaying property locations and clustering markers
+- **next-sanity 0.1.12** - Sanity CMS integration for Next.js, enabling seamless content fetching and management
+
+For more information on setting up and configuring these dependencies, refer to the [backend schemas](https://github.com/kubowania/airbnb-sanity-backend), [Sanity documentation](https://www.sanity.io/docs), and [Google Maps API documentation](https://developers.google.com/maps).
+
