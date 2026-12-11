@@ -124,3 +124,30 @@ body {
 .line {
   border: 1px solid grey;
 }
+
+.feed-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.refresh-button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  background: linear-gradient(135deg, rgb(255, 56, 92) 20%, rgb(189, 30, 89));
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.refresh-button:hover {
+  opacity: 0.9;
+}
+
+.refresh-button:active {
+  opacity: 0.8;
+}

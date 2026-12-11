@@ -1,16 +1,28 @@
 import { sanityClient, urlFor } from "../sanity"
 import Link from "next/link"
+import { useRouter } from "next/router"
 import { isMultiple } from "../utils"
 import DashboardMap from "../components/DashboardMap"
 
 const Home = ({ properties }) => {
+  const router = useRouter()
   console.log(properties)
+
+  const handleRefresh = () => {
+    router.replace(router.asPath)
+  }
+
   return (
     <>
       {properties && (
         <div className="main">
           <div className="feed-container">
-            <h1>Places to stay near you</h1>
+            <div className="feed-header">
+              <h1>Places to stay near you</h1>
+              <button className="refresh-button" onClick={handleRefresh}>
+                ↻ Refresh
+              </button>
+            </div>
             <div className="feed">
               {properties.map((property) => (
                 <Link href={`property/${property.slug.current}`}>
